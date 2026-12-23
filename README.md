@@ -16,6 +16,11 @@ Proves: Domain Join, On-Prem to Hybrid concept
 Local user `LabAdmin` - Hardware hash exported
 Proves: Cloud-Native, Autopilot, Intune ready
 
+
+## User Onboarding Script
+- Create-ITUser.ps1: Creates IT user in Brampton Users OU
+- Example: Priya sharma, IT Helpdesk, must change password at first logon
+
 ## Proof of Work
 
 ### 1. Hyper-V - All 3 VMs for Hybrid Lab
